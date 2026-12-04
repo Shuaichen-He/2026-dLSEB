@@ -1,0 +1,37 @@
+
+[Huazhaizi]
+    [✓] svg/losses.svg saved
+    [✓] pdf/losses.pdf saved
+    [✓] svg/model_output.svg saved
+    [✓] pdf/model_output.pdf saved
+    [✓] metrics_OPT.npy saved
+    [✓] Huazhaizi: compare_model_output.svg/pdf saved
+
+[Ejin]
+    [✓] svg/losses.svg saved
+    [✓] pdf/losses.pdf saved
+    [✓] svg/model_output.svg saved
+    [✓] pdf/model_output.pdf saved
+    [✓] metrics_OPT.npy saved
+    [✓] Ejin: compare_model_output.svg/pdf saved
+
+[Shenshawo]
+    [✓] svg/losses.svg saved
+    [✓] pdf/losses.pdf saved
+    [✓] svg/model_output.svg saved
+    [✓] pdf/model_output.pdf saved
+    [✓] metrics_OPT.npy saved
+    [✓] Shenshawo: compare_model_output.svg/pdf saved
+  [✓] svg/rmse_compare.svg and pdf/rmse_compare.pdf saved
+  [✓] svg/corr_compare.svg and pdf/corr_compare.pdf saved
+  [✓] svg/T_depth_rmse.svg and pdf/T_depth_rmse.pdf saved
+
+  [✓] comparison.log saved → /Users/hsc/Desktop/2026-dLSEB/Experiments/discussion/loss_add_std/compare/comparison.log
+  Corr std  |      0.996      0.997      0.953      0.974      0.975      0.919      0.938      0.975
+
+Mean over 3 sites (soil temperature RMSE, K)
+------------------------------------------------------------------------------------------------------------------------
+  T2cm       OPT=4.546  OPT-std=4.255  Δ=-0.291  (-6.4%)
+  T4cm       OPT=4.625  OPT-std=4.519  Δ=-0.106  (-2.3%)
+  T10cm      OPT=4.101  OPT-std=2.567  Δ=-1.534  (-37.4%)
+  T20cm      OPT=3.186  OPT-std=2.114  Δ=-1.072  (-33.6%)

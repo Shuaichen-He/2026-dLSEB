@@ -1,0 +1,35 @@
+================================================================================================
+  z0h_training — Summary of physical parameters and training Loss
+  Objective (same as OPT experiments):
+    Loss = RMSE(T_4layer) + RMSE(Rsu) + RMSE(Rlu) + RMSE(H)
+           + RMSE(k*(T10cm - T4cm)/0.06  vs  G@6cm)
+================================================================================================
+
+  Site       Config       alpha     sigma       z0m         k            C        c       Loss
+  --------------------------------------------------------------------------------------------
+  Huazhaizi  EST         0.2406    0.8712    0.0314    0.9857 1502896.5196   0.1300   109.9501
+  Huazhaizi  OPT         0.2498    0.9541    0.0240    0.2751      14.7952   0.1300    84.5020
+  Huazhaizi  OPT-c       0.2398    0.8914    0.0516    0.2397      14.0803   0.4840    35.9171
+  Huazhaizi  NN-c        0.2400    0.9990    0.0513    0.2839      14.2085        —    43.9348
+
+  Ejin       EST         0.2640    0.9032    0.0023    2.4728 2175050.5560   0.1300   135.5679
+  Ejin       OPT         0.2600    0.9853    0.0935    1.0346      13.9351   0.1300    59.1164
+  Ejin       OPT-c       0.2583    0.8194    0.0528    0.7827      13.7694   0.3749    46.0938
+  Ejin       NN-c        0.2585    0.8226    0.0059    0.7685      13.7822        —    45.1994
+
+  Shenshawo  EST         0.2339    0.8537    0.0718    0.4319 3214071.0674   0.1300    83.6524
+  Shenshawo  OPT         0.2323    0.9990    0.0511    0.5111      14.9869   0.1300    65.0445
+  Shenshawo  OPT-c       0.2278    0.9851    0.2145    0.3385      14.7029   0.3415    41.5238
+  Shenshawo  NN-c        0.2289    0.9990    0.0789    0.3724      14.6633        —    46.4134
+
+  EST Loss breakdown (recomputed via dLSEB forward, original zh c=0.13):
+  --------------------------------------------------------------------------------------------
+  Site           RMSE_T   RMSE_Rsu   RMSE_Rlu    RMSE_H    RMSE_G      Total
+  Huazhaizi      3.8321     3.2418    34.7571   34.6305   33.4886   109.9501
+  Ejin           2.1697    10.1328    19.8075   54.6016   48.8563   135.5679
+  Shenshawo      5.7255     6.1874    27.6641   34.6017    9.4737    83.6524
+
+  Note: EST uses the initial estimated parameters (data/3.estimate_parameters)
+        with the original zh formula (c = 0.13). Its Loss is computed here,
+        while OPT / OPT-c / NN-c Loss values are read from each experiment's
+        saved loss_history (final epoch). C is the emissivity-related constant.

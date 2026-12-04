@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS / editor
+.DS_Store
+.rumdl_cache/
+.vscode/
+.idea/
+
+# Manuscript sources (not part of the software release)
+paper/
+
+# Bulky or regenerable artifacts (raw station Excel, model outputs, local docs)
+*.npy
+*.xlsx
+*.docx
+.ipynb_checkpoints/

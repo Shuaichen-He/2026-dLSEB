@@ -1,0 +1,91 @@
+site,run,var,RMSE,Corr
+Huazhaizi,OPT,Rsu,3.3376,0.9993
+Huazhaizi,OPT,Rlu,26.7152,0.9850
+Huazhaizi,OPT,H,30.5718,0.9801
+Huazhaizi,OPT,G6,12.2034,0.9605
+Huazhaizi,OPT,T2cm,3.5636,0.9100
+Huazhaizi,OPT,T10cm,1.3218,0.9217
+Huazhaizi,OPT-c map,Rsu,3.3376,0.9993
+Huazhaizi,OPT-c map,Rlu,17.3432,0.9941
+Huazhaizi,OPT-c map,H,33.1615,0.9775
+Huazhaizi,OPT-c map,G6,18.6724,0.9741
+Huazhaizi,OPT-c map,T2cm,4.3582,0.8987
+Huazhaizi,OPT-c map,T10cm,2.2451,0.9434
+Huazhaizi,OPT-c,Rsu,3.2054,0.9993
+Huazhaizi,OPT-c,Rlu,4.1350,0.9984
+Huazhaizi,OPT-c,H,21.0939,0.9827
+Huazhaizi,OPT-c,G6,2.6683,0.9961
+Huazhaizi,OPT-c,T2cm,6.8277,0.8517
+Huazhaizi,OPT-c,T10cm,2.0708,0.9844
+Huazhaizi,NN-c map,Rsu,3.3376,0.9993
+Huazhaizi,NN-c map,Rlu,17.7480,0.9944
+Huazhaizi,NN-c map,H,22.8959,0.9799
+Huazhaizi,NN-c map,G6,15.1805,0.9732
+Huazhaizi,NN-c map,T2cm,3.7037,0.9001
+Huazhaizi,NN-c map,T10cm,1.2958,0.9419
+Huazhaizi,NN-c,Rsu,3.2109,0.9993
+Huazhaizi,NN-c,Rlu,8.3522,0.9964
+Huazhaizi,NN-c,H,24.7680,0.9815
+Huazhaizi,NN-c,G6,2.9532,0.9950
+Huazhaizi,NN-c,T2cm,5.9411,0.8632
+Huazhaizi,NN-c,T10cm,3.5596,0.9636
+Ejin,OPT,Rsu,9.7965,0.9908
+Ejin,OPT,Rlu,11.6359,0.9953
+Ejin,OPT,H,23.8160,0.9762
+Ejin,OPT,G6,11.5098,0.9848
+Ejin,OPT,T2cm,3.8065,0.9773
+Ejin,OPT,T10cm,3.1275,0.9871
+Ejin,OPT-c map,Rsu,9.7965,0.9908
+Ejin,OPT-c map,Rlu,15.6956,0.9948
+Ejin,OPT-c map,H,24.5489,0.9792
+Ejin,OPT-c map,G6,12.3783,0.9916
+Ejin,OPT-c map,T2cm,2.6874,0.9775
+Ejin,OPT-c map,T10cm,1.7867,0.9928
+Ejin,OPT-c,Rsu,9.7869,0.9908
+Ejin,OPT-c,Rlu,4.8817,0.9962
+Ejin,OPT-c,H,21.3177,0.9796
+Ejin,OPT-c,G6,7.2084,0.9934
+Ejin,OPT-c,T2cm,2.8920,0.9709
+Ejin,OPT-c,T10cm,2.1748,0.9948
+Ejin,NN-c map,Rsu,9.7965,0.9908
+Ejin,NN-c map,Rlu,14.6093,0.9959
+Ejin,NN-c map,H,22.7844,0.9799
+Ejin,NN-c map,G6,11.7756,0.9914
+Ejin,NN-c map,T2cm,2.8267,0.9772
+Ejin,NN-c map,T10cm,1.9620,0.9926
+Ejin,NN-c,Rsu,9.7922,0.9908
+Ejin,NN-c,Rlu,4.5606,0.9966
+Ejin,NN-c,H,20.0129,0.9818
+Ejin,NN-c,G6,7.7103,0.9932
+Ejin,NN-c,T2cm,3.0305,0.9705
+Ejin,NN-c,T10cm,2.4666,0.9931
+Shenshawo,OPT,Rsu,6.0031,0.9960
+Shenshawo,OPT,Rlu,18.7030,0.9915
+Shenshawo,OPT,H,26.2755,0.9542
+Shenshawo,OPT,G6,9.4130,0.9769
+Shenshawo,OPT,T2cm,5.7360,0.9731
+Shenshawo,OPT,T10cm,6.5149,0.8116
+Shenshawo,OPT-c map,Rsu,6.0031,0.9960
+Shenshawo,OPT-c map,Rlu,10.9387,0.9957
+Shenshawo,OPT-c map,H,21.5608,0.9527
+Shenshawo,OPT-c map,G6,11.9495,0.9843
+Shenshawo,OPT-c map,T2cm,4.5509,0.9764
+Shenshawo,OPT-c map,T10cm,5.3633,0.8317
+Shenshawo,OPT-c,Rsu,5.7592,0.9960
+Shenshawo,OPT-c,Rlu,4.2521,0.9987
+Shenshawo,OPT-c,H,20.9260,0.9544
+Shenshawo,OPT-c,G6,6.1539,0.9854
+Shenshawo,OPT-c,T2cm,4.2221,0.9719
+Shenshawo,OPT-c,T10cm,4.0781,0.9242
+Shenshawo,NN-c map,Rsu,6.0031,0.9960
+Shenshawo,NN-c map,Rlu,11.4488,0.9961
+Shenshawo,NN-c map,H,21.4999,0.9512
+Shenshawo,NN-c map,G6,11.5218,0.9846
+Shenshawo,NN-c map,T2cm,4.6732,0.9757
+Shenshawo,NN-c map,T10cm,5.4790,0.8379
+Shenshawo,NN-c,Rsu,5.7925,0.9960
+Shenshawo,NN-c,Rlu,6.5896,0.9979
+Shenshawo,NN-c,H,25.2266,0.9561
+Shenshawo,NN-c,G6,4.5226,0.9908
+Shenshawo,NN-c,T2cm,4.6793,0.9625
+Shenshawo,NN-c,T10cm,3.9123,0.8721
