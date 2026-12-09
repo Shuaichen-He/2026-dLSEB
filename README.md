@@ -50,4 +50,4 @@ See the README in each directory for the full command-line options and the discu
 
 ## License
 
-For academic research use.
+Distributed under the MIT License. See `LICENSE` for details.

@@ -3,6 +3,7 @@ name = "paper-2026-lsm-diff-energy"
 version = "0.1.0"
 description = "dLSEB: a differentiable land surface energy balance model in JAX"
 readme = "README.md"
+license = { text = "MIT" }
 requires-python = ">=3.12"
 dependencies = [
     "equinox>=0.13.8",
